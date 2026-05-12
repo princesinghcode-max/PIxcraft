@@ -1,0 +1,76 @@
+import { 
+  Minimize, 
+  Expand, 
+  Crop, 
+  RotateCw, 
+  Stamp, 
+  RefreshCw, 
+  Image as ImageIcon 
+} from 'lucide-react';
+
+export const TOOLS = [
+  {
+    id: 'compress',
+    name: 'Compress Image',
+    route: '/compress-image',
+    icon: Minimize,
+    description: 'Reduce image file size without losing quality.',
+    color: '#3B82F6',
+  },
+  {
+    id: 'resize',
+    name: 'Resize Image',
+    route: '/resize-image',
+    icon: Expand,
+    description: 'Change image dimensions by pixels or percentage.',
+    color: '#8B5CF6',
+  },
+  {
+    id: 'crop',
+    name: 'Crop Image',
+    route: '/crop-image',
+    icon: Crop,
+    description: 'Crop any area of your image with presets.',
+    color: '#10B981',
+  },
+  {
+    id: 'rotate',
+    name: 'Rotate & Flip',
+    route: '/rotate-image',
+    icon: RotateCw,
+    description: 'Rotate 90°/180° or flip your images instantly.',
+    color: '#F59E0B',
+  },
+  {
+    id: 'watermark',
+    name: 'Watermark Image',
+    route: '/watermark-image',
+    icon: Stamp,
+    description: 'Add text or logo watermark to your photos.',
+    color: '#EF4444',
+  },
+  {
+    id: 'convert',
+    name: 'Convert Image',
+    route: '/convert-image',
+    icon: RefreshCw,
+    description: 'Convert between JPG, PNG, and WebP formats.',
+    color: '#06B6D4',
+  },
+  {
+    id: 'remove-bg',
+    name: 'Remove Background',
+    route: '/remove-background',
+    icon: ImageIcon,
+    description: 'Automatically remove image backgrounds with AI.',
+    color: '#8B5CF6',
+  },
+  {
+    id: 'meme',
+    name: 'Meme Generator',
+    route: '/meme-generator',
+    icon: ImageIcon,
+    description: 'Create funny memes with custom text in seconds.',
+    color: '#EC4899',
+  },
+];
